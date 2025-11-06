@@ -6,10 +6,10 @@ A curated list of **verified companies that hire remote professionals worldwide*
 
 ## 🧭 About This List
 
-This list was created to help remote job seekers find **legitimate, remote-friendly companies** — no spam, no scams, no fake listings.
+This list was created to help remote job seekers find **legitimate, fully remote companies** — no spam, no scams, no fake listings.
 Each company listed here has:
 
-✅ Verified remote or hybrid policies
+✅ Verified fully remote policies (100% remote-first)
 ✅ Active job openings in 2025
 ✅ A strong reputation for supporting global, flexible work
 
@@ -33,7 +33,6 @@ Each company listed here has:
 | **InVision** | Design Collaboration | Global | [invisionapp.com/company#careers](https://www.invisionapp.com/company#careers) |
 | **Help Scout** | Customer Support SaaS | Global | [helpscout.com/company/careers](https://www.helpscout.com/company/careers/) |
 | **Webflow** | No-code / Design | Global | [webflow.com/careers](https://webflow.com/careers) |
-| **RemoteOK** | Job Board / Marketplace | Global | [remoteok.com](https://remoteok.com) |
 | **Miro** | Collaboration Software | Global | [miro.com/careers](https://miro.com/careers) |
 | **Canonical** | Open Source / Linux | Global | [canonical.com/careers](https://canonical.com/careers) |
 | **Linear** | Productivity / Software | Global | [linear.app/careers](https://linear.app/careers) |

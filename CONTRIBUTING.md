@@ -1,6 +1,6 @@
 # Contributing to Verified Remote Companies
 
-Thank you for your interest in contributing to this list! We welcome additions of legitimate remote-friendly companies.
+Thank you for your interest in contributing to this list! We welcome additions of legitimate **fully remote** companies (100% remote-first, no office requirements).
 
 ## How to Contribute
 
@@ -17,7 +17,7 @@ To suggest a new company, please open a **Pull Request** with the following info
 
 Before submitting, please ensure the company meets these requirements:
 
-✅ **Explicitly offers remote positions** (not just "remote during COVID")
+✅ **100% remote-first company** (fully remote, no office requirements)
 ✅ **Active job openings** in 2025 or regular hiring
 ✅ **Verifiable careers page** with remote listings
 ✅ **Good reputation** (check Glassdoor, employee reviews)
@@ -57,7 +57,8 @@ If a careers page link is broken:
 
 ## What We Don't Accept
 
-❌ **Recruitment agencies** (unless they hire their own remote team)
+❌ **Recruitment agencies or job boards** (unless they hire their own remote team)
+❌ **Hybrid companies** (companies that require office attendance, even part-time)
 ❌ **Companies with only "remote within [single city]"** positions
 ❌ **Temporary/contract-only** companies (no full-time positions)
 ❌ **Companies with poor labor practices** or significant ethical concerns
