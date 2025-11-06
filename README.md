@@ -1,6 +1,8 @@
 # 🌍 Verified Remote Companies
 
-A curated list of **verified companies that hire remote professionals worldwide** — maintained by [RemoteOnly.io](https://remoteonly.io), the platform for discovering verified remote jobs updated daily.
+A curated list of **verified remote-friendly companies hiring worldwide** — maintained by [RemoteOnly](https://remoteonly.io).
+
+Discover trusted employers offering fully remote roles for developers, designers, marketers, and more.
 
 ---
 
@@ -37,12 +39,12 @@ Each company listed here has:
 | **Canonical** | Open Source / Linux | Global | [canonical.com/careers](https://canonical.com/careers) |
 | **Linear** | Productivity / Software | Global | [linear.app/careers](https://linear.app/careers) |
 | **ConvertKit** | Creator Economy | Global | [convertkit.com/careers](https://convertkit.com/careers) |
-| **RemoteOnly.io** | Job Platform | Global | [remoteonly.io](https://remoteonly.io) |
+| **RemoteOnly** | Job Platform | Global | [remoteonly.io](https://remoteonly.io) |
 
 ---
 
 ## 🌟 Explore Verified Remote Jobs
-All listings on [RemoteOnly.io](https://remoteonly.io) are **manually verified** and updated daily.
+All listings on [RemoteOnly](https://remoteonly.io) are **manually verified** and updated daily.
 Browse by category:
 
 - [Remote Developer Jobs](https://remoteonly.io/remote-software-development-jobs)
@@ -73,4 +75,4 @@ If you notice a company no longer hiring remotely, please open an Issue.
 ---
 
 ### 🕒 Last updated: November 2025
-Maintained with ❤️ by [RemoteOnly.io](https://remoteonly.io)
+Maintained with ❤️ by [RemoteOnly](https://remoteonly.io)
